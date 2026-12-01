@@ -1,8 +1,8 @@
 const CACHE_PREFIX='self-love-gym-';
-const CACHE=CACHE_PREFIX+'v12';
+const CACHE=CACHE_PREFIX+'v13';
 const ASSETS=[
-  './','./index.html','./style.css?v=7','./presentation.css?v=9','./app.js?v=11','./manifest.webmanifest',
-  './icon.svg','./icon-192.png','./icon-512.png','./greeting-3d.webp',
+  './','./index.html','./style.css?v=7','./presentation.css?v=9','./app.js?v=11','./manifest.webmanifest?v=20261201-slg-brand-icon',
+  './icon.svg?v=20261201-slg-brand-icon','./icon-192.png?v=20261201-slg-brand-icon','./icon-512.png?v=20261201-slg-brand-icon','./greeting-3d.webp',
   './assets/moves/march.webp','./assets/moves/chair-stand.webp','./assets/moves/wall-pushup.webp','./assets/moves/side-step.webp',
   './assets/moves/calf-raise.webp','./assets/moves/knee-lift.webp','./assets/moves/breathing.webp','./assets/moves/shoulder-roll.webp',
   './assets/moves/side-reach.webp','./assets/moves/torso-turn.webp','./assets/moves/ankle-circle.webp','./assets/moves/hip-hinge.webp',
