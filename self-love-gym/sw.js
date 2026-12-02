@@ -1,5 +1,5 @@
 const CACHE_PREFIX='self-love-gym-';
-const CACHE=CACHE_PREFIX+'v13';
+const CACHE=CACHE_PREFIX+'v14';
 const ASSETS=[
   './','./index.html','./style.css?v=7','./presentation.css?v=9','./app.js?v=13','./manifest.webmanifest',
   './icon.svg','./icon-192.png','./icon-512.png','./greeting-3d.webp',
