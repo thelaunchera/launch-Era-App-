@@ -1,4 +1,17 @@
 (() => {
+  // The coaching email OAuth callback currently uses this legacy redirect URI.
+  // Forward only provider callback parameters to the private Coach Desk page;
+  // ordinary free-workout navigation and localStorage progress remain untouched.
+  const callback = new URLSearchParams(window.location.search);
+  if ((callback.has('code') && callback.has('state')) || callback.has('error')) {
+    const destination = new URL('/apps/self-love-gym-coaching/', window.location.origin);
+    destination.search = window.location.search;
+    destination.hash = window.location.hash;
+    window.location.replace(destination.toString());
+    return;
+  }
+})();
+(() => {
   'use strict';
   const KEY = 'self-love-gym-v1';
   const SESSION_KEY = 'self-love-gym-active-session-v1';
