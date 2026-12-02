@@ -6,7 +6,7 @@
   const recovery = new URLSearchParams(window.location.hash.slice(1));
   const isRecovery = recovery.get('type') === 'recovery' && recovery.has('access_token');
   if ((callback.has('code') && callback.has('state')) || callback.has('error') || isRecovery) {
-    const destination = new URL('/apps/self-love-gym-coaching/', window.location.origin);
+    const destination = new URL('/apps/self-love-gym/', window.location.origin);
     destination.search = window.location.search;
     destination.hash = window.location.hash;
     window.location.replace(destination.toString());
